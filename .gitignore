@@ -1,0 +1,18 @@
+# Клонированные исходники (слишком большие для коммита)
+external/lttoolbox/
+external/apertium-kaz/
+
+# Сборка
+build/prefix/
+
+# Скомпилированный FST (можно пересобрать)
+out/*.bin
+
+# Автоматически генерируемый скрипт
+activate_env.sh
+
+# Системные файлы
+*.log
+*.tmp
+*~
+.DS_Store
